@@ -1,0 +1,25 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect a utility account",
+        "data": {"provider": "Utility", "username": "User ID or account number", "password": "Password"}
+      },
+      "reauth_confirm": {
+        "title": "Sign in again",
+        "data": {"username": "User ID or account number", "password": "Password"}
+      }
+    },
+    "error": {
+      "account_mismatch": "Sign in to the utility account already linked to this history.",
+      "invalid_auth": "Sign-in failed or the portal requires interactive verification.",
+      "cannot_connect": "Could not reach the utility portal.",
+      "unavailable_history": "The portal did not return a supported usage history."
+    },
+    "abort": {
+      "already_configured": "This utility is already configured.",
+      "reauth_successful": "Sign-in details updated.",
+      "unique_id_mismatch": "The utility does not match this configuration."
+    }
+  }
+}

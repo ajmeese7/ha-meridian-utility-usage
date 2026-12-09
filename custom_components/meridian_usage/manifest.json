@@ -1,0 +1,13 @@
+{
+  "domain": "meridian_usage",
+  "name": "Meridian Utility Usage",
+  "codeowners": ["@ajmeese7"],
+  "config_flow": true,
+  "dependencies": ["recorder"],
+  "documentation": "https://github.com/ajmeese7/ha-meridian-utility-usage#readme",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/ajmeese7/ha-meridian-utility-usage/issues",
+  "requirements": ["beautifulsoup4==4.14.3"],
+  "version": "0.1.1"
+}
