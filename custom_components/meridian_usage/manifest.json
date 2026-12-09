@@ -8,6 +8,6 @@
   "integration_type": "service",
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/ajmeese7/ha-meridian-utility-usage/issues",
-  "requirements": ["beautifulsoup4==4.14.3"],
+  "requirements": ["beautifulsoup4>=4.14.3,<5"],
   "version": "0.1.1"
 }

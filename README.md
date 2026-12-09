@@ -33,6 +33,6 @@ To upgrade the manually installed prototype, replace its integration files with 
 Run the tests with Python 3.14. They use synthetic data and require no portal account.
 
 ```sh
-python -m pip install aiohttp beautifulsoup4==4.14.3
+python -m pip install aiohttp 'beautifulsoup4>=4.14.3,<5'
 python -m unittest discover -s tests -v
 ```
